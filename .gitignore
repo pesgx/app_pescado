@@ -1,0 +1,15 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+
+# Databases
+*.db
+
+# PDF files
+*.pdf
+
+# Backup directories
+backup_v*/

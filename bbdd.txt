@@ -1,0 +1,100 @@
+Tabla: tabla_especies
+---------------------
+- id_especie (INTEGER)
+  Restricciones: PRIMARY KEY
+- codigo_especie (TEXT)
+  Restricciones: NOT NULL
+- nombre_especie (TEXT)
+- nombre_cientifico (TEXT)
+
+Tabla: sqlite_sequence
+----------------------
+- name ()
+- seq ()
+
+Tabla: tabla_proveedor
+----------------------
+- id_proveedor (INTEGER)
+  Restricciones: PRIMARY KEY
+- codigo_proveedor (TEXT)
+  Restricciones: NOT NULL
+- nombre_proveedor (TEXT)
+- nif_proveedor (TEXT)
+- nrs_proveedor (TEXT)
+
+Tabla: tabla_frescura
+---------------------
+- id_frescura (INTEGER)
+  Restricciones: PRIMARY KEY
+- nombre_frescura (TEXT)
+  Restricciones: NOT NULL
+
+Tabla: tabla_metodo
+-------------------
+- id_metodo (INTEGER)
+  Restricciones: PRIMARY KEY
+- nombre_metodo (TEXT)
+  Restricciones: NOT NULL
+
+Tabla: tabla_arte
+-----------------
+- id_arte (INTEGER)
+  Restricciones: PRIMARY KEY
+- nombre_arte (TEXT)
+  Restricciones: NOT NULL
+
+Tabla: tabla_procedencia
+------------------------
+- id_procedencia (INTEGER)
+  Restricciones: PRIMARY KEY
+- nombre_procedencia (TEXT)
+  Restricciones: NOT NULL
+
+Tabla: tabla_subzona
+--------------------
+- id_subzona (INTEGER)
+  Restricciones: PRIMARY KEY
+- nombre_subzona (TEXT)
+  Restricciones: NOT NULL
+
+Tabla: tabla_expedidor
+----------------------
+- id_expedidor (INTEGER)
+  Restricciones: PRIMARY KEY
+- nombre_expedidor (TEXT)
+  Restricciones: NOT NULL
+
+Tabla: tabla_presentacion
+-------------------------
+- id_presentacion (INTEGER)
+  Restricciones: PRIMARY KEY
+- nombre_presentacion (TEXT)
+  Restricciones: NOT NULL
+
+Tabla: tabla_registro
+---------------------
+- id_registro (INTEGER)
+  Restricciones: PRIMARY KEY
+- fecha (TEXT)
+  Restricciones: NOT NULL
+- factura (TEXT)
+- proveedor_codigo (TEXT)
+- especie_codigo (TEXT)
+- cantidad (REAL)
+- precio (REAL)
+- impuesto (REAL)
+- costo (REAL)
+- margen (REAL)
+- beneficio (REAL)
+- pvp (REAL)
+- registro_frescura (INTEGER)
+- registro_metodo (INTEGER)
+- registro_arte (INTEGER)
+- registro_procedencia (INTEGER)
+- registro_subzona (INTEGER)
+- registro_expedidor (INTEGER)
+- registro_presentacion (INTEGER)
+- lote_interno (TEXT)
+- lote_externo (TEXT)
+- nota_interna (TEXT)
+- nota_externa (TEXT)
